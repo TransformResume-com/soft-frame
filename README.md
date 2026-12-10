@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/soft-frame?ref=github)
 
-![Soft Frame template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c7f-7cdb-772e-9cca-4c8c4c539d19/1796850230811.webp)
+![Soft Frame](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c7f-7cdb-772e-9cca-4c8c4c539d19/1796850230811.webp)
 
 [Download the sample PDF](soft-frame.pdf)
 
